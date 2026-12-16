@@ -37,7 +37,7 @@ export class Game {
     $('#btnSkip').onclick = () => this.skipIntro();
     $('#btnAgain').onclick = () => this.start(true); $('#btnMenu').onclick = () => this.menu();
     $('#tMusic').onclick = (e) => { this.audio.init(); this.audio.setMusic(!this.audio.musicOn); e.currentTarget.classList.toggle('off', !this.audio.musicOn); };
-    $('#tVoice').onclick = (e) => { this.audio.init(); this.audio.setVoice(!this.audio.voiceOn); e.currentTarget.classList.toggle('off', !this.audio.voiceOn); };
+    $('#tVoice').onclick = (e) => { this.audio.init(); this.audio.setVoice(!this.audio.voiceOn); if (!this.audio.voiceOn) this.voice.stop(); e.currentTarget.classList.toggle('off', !this.audio.voiceOn); };
     $('#tFull').onclick = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
     addEventListener('keydown', (e) => {
       if (this.phase === 'cinematic' && (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter')) return this.skipIntro();
@@ -53,12 +53,25 @@ export class Game {
   }
   show(sel, on) { $(sel).classList.toggle('on', on); }
   sleep(ms) { const tk = this.token; ms *= (window.__FAST ? 0.04 : 1); return new Promise((res, rej) => setTimeout(() => (tk === this.token ? res() : rej('abort')), ms)); }
-  async say(text, ms) {
-    const st = this.stage; st.host.setTalking(true); this.caption(text);
+  // Espera a que el presentador termine lo que estaba diciendo, para no cortarlo.
+  async quiet() {
+    const tk = this.token;
+    await Promise.all([this.voice.idle(), this.audio.speakIdle()]);
+    if (tk !== this.token) throw 'abort';
+  }
+  // tts=false: solo voz pregrabada (sin voz del navegador si falta el audio)
+  async say(text, ms, tts = true) {
+    await this.quiet();
+    const st = this.stage, tk = this.token; st.host.setTalking(true); this.caption(text);
+    const min = ms ?? Math.max(1400, text.length * 62);
     const clip = this.voice.play(text); // voz pregrabada si existe; si no, la del navegador
-    const wait = this.sleep(ms ?? Math.max(1400, text.length * 62));
-    if (clip) await Promise.all([clip, this.sleep(600)]); else { this.audio.speak(text); await wait; }
-    st.host.setTalking(false);
+    if (clip) {
+      const ok = await clip; if (tk !== this.token) throw 'abort';
+      st.host.setTalking(false); await this.sleep(ok ? 350 : min);
+    } else {
+      const sp = tts ? this.audio.speak(text) : Promise.resolve();
+      await Promise.all([sp, this.sleep(min)]); st.host.setTalking(false);
+    }
   }
   caption(t) { const c = $('#caption'); if (!t) return c.classList.remove('on'); c.textContent = t; c.classList.add('on'); }
 
@@ -80,6 +93,7 @@ export class Game {
     const done = () => { if (this.phase !== 'cinematic') return; document.body.className = 'is-play'; this.phase = 'show'; this.show_().catch(() => {}); };
     this.introDone = done;
     if (skipIntro) { st.cinematic = false; st.setShot('main', 0.01); st.snapShot(); done(); return; }
+    this.voice.preload(SAY.welcome[0], SAY.start[0]);
     st.playIntro(done); this.audio.whoosh();
     // locución de apertura durante el giro
     const tk = this.token; setTimeout(() => { if (tk === this.token && this.phase === 'cinematic') { st.host.setTalking(true); this.caption(SAY.welcome[0]); if (!this.voice.play(SAY.welcome[0])) this.audio.speak(SAY.welcome[0]); this.audio.applause(4, 0.3); } }, 5200);
@@ -115,6 +129,7 @@ export class Game {
   async ask() {
     const st = this.stage, i = this.idx, q = this.run.picked[i]; this.phase = 'show'; this.locked = true;
     this.refreshLadder(); this.renderQuestion();
+    this.voice.preload(q.q, q.fact, ...SAY.sure, ...SAY.ok);
     // plano según dificultad: más cerrado en las difíciles
     st.setShot(i >= 13 ? 'push' : i >= 10 ? 'two' : 'main', 2.2);
     st.contestant.setState('read'); st.stage_look = 'screen'; st.setLookMode(st.contestant, 'screen'); st.setLookMode(st.host, 'other');
@@ -168,7 +183,7 @@ export class Game {
     if (last) { st.burst(280); this.audio.win(); }
     await this.say(last ? SAY.win[0] : pick(SAY.ok), last ? 4200 : 1800);
     if (safe && !last) await this.say(fmt(SAY.safe[0], { p: money(PRIZES[this.idx]) }), 3200);
-    this.caption(this.run.picked[this.idx].fact); this.voice.play(this.run.picked[this.idx].fact); await this.sleep(Math.max(3200, this.run.picked[this.idx].fact.length * 42));
+    await this.say(this.run.picked[this.idx].fact, Math.max(3200, this.run.picked[this.idx].fact.length * 42), false);
     if (last) return this.end('win', PRIZES[14]);
     this.idx++; st.contestant.setState('listen'); st.host.setState('idle'); this.audio.setMode(this.idx >= 10 ? 'tension' : 'calm'); await this.ask();
   }
@@ -179,7 +194,7 @@ export class Game {
     await this.sleep(700); el[q.correct].classList.add('right', 'blink2');
     st.contestant.setState('sad'); st.host.setState('sorry'); st.crowd('murmur', 3.5); this.audio.murmur(3); st.setShot('main', 2.2);
     await this.say(fmt(pick(SAY.bad), { l: `${LET[q.correct]}: ${q.options[q.correct]}` }), 3600);
-    this.caption(q.fact); this.voice.play(q.fact); await this.sleep(Math.max(3000, q.fact.length * 42));
+    await this.say(q.fact, Math.max(3000, q.fact.length * 42), false);
     const safeWin = this.idx >= 10 ? PRIZES[9] : this.idx >= 5 ? PRIZES[4] : 0;
     this.end('lose', safeWin);
   }

@@ -85,16 +85,23 @@ export class AudioEngine {
   gasp() { if (this.ctx) this._noise(this.ctx.currentTime, 0.5, 1400, 1, 0.25); }
 
   // Voz del presentador (Web Speech API, si el navegador la ofrece)
+  // Devuelve una promesa que se resuelve cuando termina de hablar (o enseguida si no hay voz).
   speak(text) {
-    if (!this.voiceOn || !('speechSynthesis' in window)) return;
+    if (!this.voiceOn || !('speechSynthesis' in window)) return Promise.resolve();
     try {
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text.replace(/[¿¡]/g, ''));
       const vs = speechSynthesis.getVoices();
       const v = vs.find((x) => /es-AR/i.test(x.lang)) || vs.find((x) => /es-(MX|US|419)/i.test(x.lang)) || vs.find((x) => /^es/i.test(x.lang));
       if (v) u.voice = v; u.lang = v ? v.lang : 'es-AR'; u.rate = 1.02; u.pitch = 0.9; u.volume = 0.95;
+      this.speaking = new Promise((res) => {
+        const cap = setTimeout(res, text.length * 95 + 2500); // algunos navegadores no avisan el final
+        u.onend = u.onerror = () => { clearTimeout(cap); res(); };
+      });
       speechSynthesis.speak(u);
-    } catch (e) { /* sin voz */ }
+      return this.speaking;
+    } catch (e) { return Promise.resolve(); }
   }
+  speakIdle() { return this.speaking || Promise.resolve(); }
   stopSpeak() { if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 }
