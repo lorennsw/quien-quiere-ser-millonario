@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuánto sabés del Underground Argentino?</title>
+<meta name="description" content="Concurso de preguntas 3D ambientado en el underground argentino.">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.min.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body class="is-menu">
+<canvas id="gl"></canvas>
+<div id="loading">CARGANDO ESTUDIO…</div>
+<div id="nogl">Tu navegador no pudo iniciar WebGL. Probá con Chrome, Edge o Firefox actualizados.</div>
+<div class="vignette"></div>
+<div class="bar top"></div><div class="bar bottom"></div>
+
+<!-- MENÚ PRINCIPAL -->
+<section id="menu">
+  <div class="live">● EN VIVO</div>
+  <h1><span>¿CUÁNTO SABÉS DEL</span><strong>UNDERGROUND</strong><strong class="b">ARGENTINO?</strong></h1>
+  <p class="sub">El concurso de preguntas de la escena · 15 preguntas · 3 comodines</p>
+  <nav>
+    <button id="btnPlay" class="big">JUGAR</button>
+    <button id="btnHow">CÓMO JUGAR</button>
+    <button id="btnCred">CRÉDITOS</button>
+  </nav>
+</section>
+
+<!-- HUD DEL CONCURSO -->
+<section id="hud">
+  <div id="brand"><span class="dot"></span>¿CUÁNTO SABÉS DEL <b>UNDERGROUND ARGENTINO?</b></div>
+  <div id="llRow">
+    <button id="llF" class="ll" title="50/50: elimina dos respuestas incorrectas"><b>50<i>/</i>50</b><small>50/50</small></button>
+    <button id="llP" class="ll" title="Preguntar al público"><b>👥</b><small>PÚBLICO</small></button>
+    <button id="llS" class="ll" title="Cambiar la pregunta"><b>⟳</b><small>CAMBIO</small></button>
+  </div>
+  <ol id="ladder"></ol>
+  <div id="caption"></div>
+  <div id="qpanel">
+    <div id="qnum"></div>
+    <div id="qtext"></div>
+    <div id="opts">
+      <button class="opt"><em>A</em><span class="t"></span><i class="bar"></i><u class="pc"></u></button>
+      <button class="opt"><em>B</em><span class="t"></span><i class="bar"></i><u class="pc"></u></button>
+      <button class="opt"><em>C</em><span class="t"></span><i class="bar"></i><u class="pc"></u></button>
+      <button class="opt"><em>D</em><span class="t"></span><i class="bar"></i><u class="pc"></u></button>
+    </div>
+    <div id="actions"><button id="btnQuit">RETIRARME</button><button id="btnConfirm">CONFIRMAR</button></div>
+  </div>
+</section>
+
+<button id="btnSkip">SALTAR INTRO ›</button>
+
+<div id="toggles">
+  <button id="tMusic" title="Música">♪</button><button id="tVoice" title="Voz del presentador">🎙</button><button id="tFull" title="Pantalla completa">⛶</button>
+</div>
+
+<!-- FIN -->
+<section id="end">
+  <div class="card">
+    <h2 id="endTitle"></h2><p id="endMsg"></p>
+    <div class="lbl">TU PREMIO</div><div id="endPrize"></div>
+    <div class="row"><button id="btnAgain" class="big">JUGAR DE NUEVO</button><button id="btnMenu">MENÚ</button></div>
+  </div>
+</section>
+
+<!-- MODALES -->
+<div id="veil">
+  <div class="modal" id="modalHow">
+    <h2>CÓMO JUGAR</h2>
+    <ul>
+      <li>Sos el concursante de la izquierda. El presentador está a tu derecha.</li>
+      <li>Respondé <b>15 preguntas</b> sobre el underground argentino. Cada una tiene 4 opciones y una sola es correcta.</li>
+      <li>Elegí con el mouse o con las teclas <b>A B C D</b> y confirmá con el botón o con <b>Enter</b>.</li>
+      <li>Hay dos <b>puntos de seguridad</b>: preguntas 5 y 10. Si fallás después de ellos, te llevás ese premio.</li>
+      <li>Comodines (uno de cada uno): <b>50/50</b>, <b>público</b> y <b>cambio de pregunta</b>.</li>
+      <li>Podés <b>retirarte</b> antes de responder y quedarte con lo acumulado.</li>
+    </ul>
+    <button class="close">ENTENDIDO</button>
+  </div>
+  <div class="modal" id="modalCred">
+    <h2>CRÉDITOS</h2>
+    <ul>
+      <li>Un juego de trivia sobre la escena underground argentina.</li>
+      <li>Hecho con Three.js: estudio, personajes y cámara se renderizan en 3D en tu navegador.</li>
+      <li>Música y efectos sintetizados con WebAudio. Voz del presentador: síntesis de voz del navegador.</li>
+      <li>Las preguntas usan datos publicados en prensa y fuentes públicas (Rolling Stone, IndieHoy, Mercado, Remezcla, Wikipedia, The Needle Drop).</li>
+    </ul>
+    <button class="close">VOLVER</button>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
