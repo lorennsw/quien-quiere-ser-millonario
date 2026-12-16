@@ -30,5 +30,5 @@ Settings → Pages → **Deploy from a branch** → rama `main`, carpeta `/ (roo
 
 ## Preguntas
 
-Solo se usan artistas de la lista del proyecto y datos verificados con fuentes públicas.
+Solo se usan artistas de la lista del proyecto y datos de fichas públicas (Spotify, Apple Music, Album of the Year, Rate Your Music, MusicBrainz, Wikipedia). Sin datos: El Bana y Prodfresko.
 Para agregar preguntas, ver el encabezado de `js/questions.js`.
