@@ -32,3 +32,13 @@ Settings → Pages → **Deploy from a branch** → rama `main`, carpeta `/ (roo
 
 Solo se usan artistas de la lista del proyecto y datos de fichas públicas (Spotify, Apple Music, Album of the Year, Rate Your Music, MusicBrainz, Wikipedia). Rageylo figura como LoLo. Sin datos: El Bana y Prodfresko.
 Para agregar preguntas, ver el encabezado de `js/questions.js`.
+
+## Voz del presentador (ElevenLabs)
+
+El juego reproduce `audio/voice/<clave>.mp3` cuando existe; si no, usa la voz del navegador.
+
+1. `node tools/voice-lines.mjs` genera `audio/voice/lines.json` (clave + texto de cada frase).
+2. Por cada entrada, generar el audio con ElevenLabs y guardarlo como `audio/voice/<clave>.mp3`.
+3. Agregar las claves grabadas a `audio/voice/index.json` (array de strings).
+
+Si cambian las preguntas o las frases, volver a correr el paso 1 y grabar solo las claves nuevas.

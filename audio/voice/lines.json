@@ -1,0 +1,838 @@
+[
+ {
+  "key": "beef1cd0",
+  "text": "¡Muy buenas noches y bienvenidos a «¿Cuánto sabés del underground argentino?»! Hoy tenemos a un concursante que dice conocer la escena de verdad. ¡Vamos a comprobarlo!"
+ },
+ {
+  "key": "423090d8",
+  "text": "Es momento de jugar. Tenés quince preguntas por delante y tres comodines. ¿Listo?"
+ },
+ {
+  "key": "972cfbe0",
+  "text": "Estamos llegando a la pregunta final. Un millón de pesos. Todo el estudio contiene el aliento."
+ },
+ {
+  "key": "4ac4fae4",
+  "text": "Estamos muy cerca. Esta es una pregunta para verdaderos conocedores."
+ },
+ {
+  "key": "6d7d11f6",
+  "text": "¿Estás seguro de esa respuesta?"
+ },
+ {
+  "key": "a219f884",
+  "text": "¿Es tu respuesta final?"
+ },
+ {
+  "key": "b7f15839",
+  "text": "Es momento de tomar una decisión. ¿Estás seguro?"
+ },
+ {
+  "key": "ce4ed10e",
+  "text": "¡Respuesta correcta!"
+ },
+ {
+  "key": "9b9598a3",
+  "text": "¡Correcto! Qué manera de conocer la escena."
+ },
+ {
+  "key": "9abbd245",
+  "text": "¡Exacto! El público está de pie."
+ },
+ {
+  "key": "fad933fd",
+  "text": "Vamos a eliminar dos respuestas incorrectas. Cincuenta cincuenta."
+ },
+ {
+  "key": "3cbb4288",
+  "text": "Vamos a ver qué opina el público. Estudio, ¡voten!"
+ },
+ {
+  "key": "f492e48d",
+  "text": "Cambiamos la pregunta. Una nueva, de la misma dificultad."
+ },
+ {
+  "key": "4c95c223",
+  "text": "¡Un millón de pesos! ¡Sos un verdadero conocedor del underground argentino!"
+ },
+ {
+  "key": "95cdfde1",
+  "text": "Vamos a ver si tu intuición no falla..."
+ },
+ {
+  "key": "b50b9695",
+  "text": "Silencio en el estudio... la respuesta es..."
+ },
+ {
+  "key": "ba7dda70",
+  "text": "Lamentablemente, esa no era la respuesta."
+ },
+ {
+  "key": "34d88df8",
+  "text": "Atención, esta pregunta vale $ 100."
+ },
+ {
+  "key": "417becf4",
+  "text": "Vamos con la pregunta número 1, por $ 100."
+ },
+ {
+  "key": "69734ee2",
+  "text": "Pregunta 1. En juego: $ 100."
+ },
+ {
+  "key": "39d1940f",
+  "text": "Atención, esta pregunta vale $ 200."
+ },
+ {
+  "key": "829085fe",
+  "text": "Vamos con la pregunta número 2, por $ 200."
+ },
+ {
+  "key": "98f4b1fc",
+  "text": "Pregunta 2. En juego: $ 200."
+ },
+ {
+  "key": "a7229d1a",
+  "text": "Atención, esta pregunta vale $ 300."
+ },
+ {
+  "key": "82915af4",
+  "text": "Vamos con la pregunta número 3, por $ 300."
+ },
+ {
+  "key": "36cd8ee6",
+  "text": "Pregunta 3. En juego: $ 300."
+ },
+ {
+  "key": "a0b32d74",
+  "text": "Atención, esta pregunta vale $ 500."
+ },
+ {
+  "key": "f850b817",
+  "text": "Vamos con la pregunta número 4, por $ 500."
+ },
+ {
+  "key": "3aaf4cf1",
+  "text": "Pregunta 4. En juego: $ 500."
+ },
+ {
+  "key": "ed1beb12",
+  "text": "Atención, esta pregunta vale $ 1.000."
+ },
+ {
+  "key": "1e2aa23a",
+  "text": "Vamos con la pregunta número 5, por $ 1.000."
+ },
+ {
+  "key": "091529f4",
+  "text": "Pregunta 5. En juego: $ 1.000."
+ },
+ {
+  "key": "aa796979",
+  "text": "Atención, esta pregunta vale $ 2.000."
+ },
+ {
+  "key": "9d6d93c0",
+  "text": "Vamos con la pregunta número 6, por $ 2.000."
+ },
+ {
+  "key": "037e567a",
+  "text": "Pregunta 6. En juego: $ 2.000."
+ },
+ {
+  "key": "98f7dc6f",
+  "text": "Atención, esta pregunta vale $ 4.000."
+ },
+ {
+  "key": "80e4e085",
+  "text": "Vamos con la pregunta número 7, por $ 4.000."
+ },
+ {
+  "key": "c1b7c2ef",
+  "text": "Pregunta 7. En juego: $ 4.000."
+ },
+ {
+  "key": "b48c0453",
+  "text": "Atención, esta pregunta vale $ 8.000."
+ },
+ {
+  "key": "6ec16148",
+  "text": "Vamos con la pregunta número 8, por $ 8.000."
+ },
+ {
+  "key": "b337957e",
+  "text": "Pregunta 8. En juego: $ 8.000."
+ },
+ {
+  "key": "d71f7bd0",
+  "text": "Atención, esta pregunta vale $ 16.000."
+ },
+ {
+  "key": "d8b08c6c",
+  "text": "Vamos con la pregunta número 9, por $ 16.000."
+ },
+ {
+  "key": "9d507cb6",
+  "text": "Pregunta 9. En juego: $ 16.000."
+ },
+ {
+  "key": "1bc3b622",
+  "text": "Atención, esta pregunta vale $ 32.000."
+ },
+ {
+  "key": "c289c89e",
+  "text": "Vamos con la pregunta número 10, por $ 32.000."
+ },
+ {
+  "key": "727bcedc",
+  "text": "Pregunta 10. En juego: $ 32.000."
+ },
+ {
+  "key": "54dce933",
+  "text": "Atención, esta pregunta vale $ 64.000."
+ },
+ {
+  "key": "39bf3e3e",
+  "text": "Vamos con la pregunta número 11, por $ 64.000."
+ },
+ {
+  "key": "3e36968c",
+  "text": "Pregunta 11. En juego: $ 64.000."
+ },
+ {
+  "key": "a54072e1",
+  "text": "Atención, esta pregunta vale $ 125.000."
+ },
+ {
+  "key": "221cc107",
+  "text": "Vamos con la pregunta número 12, por $ 125.000."
+ },
+ {
+  "key": "ce43d8dd",
+  "text": "Pregunta 12. En juego: $ 125.000."
+ },
+ {
+  "key": "778037b2",
+  "text": "Atención, esta pregunta vale $ 250.000."
+ },
+ {
+  "key": "78186c3b",
+  "text": "Vamos con la pregunta número 13, por $ 250.000."
+ },
+ {
+  "key": "1e2e5e05",
+  "text": "Pregunta 13. En juego: $ 250.000."
+ },
+ {
+  "key": "8c848a86",
+  "text": "Atención, esta pregunta vale $ 500.000."
+ },
+ {
+  "key": "542ef89e",
+  "text": "Vamos con la pregunta número 14, por $ 500.000."
+ },
+ {
+  "key": "0df101d0",
+  "text": "Pregunta 14. En juego: $ 500.000."
+ },
+ {
+  "key": "75485dc8",
+  "text": "Atención, esta pregunta vale $ 1.000.000."
+ },
+ {
+  "key": "c3fbb50b",
+  "text": "Vamos con la pregunta número 15, por $ 1.000.000."
+ },
+ {
+  "key": "7cc49c4d",
+  "text": "Pregunta 15. En juego: $ 1.000.000."
+ },
+ {
+  "key": "14812f85",
+  "text": "¡Punto de seguridad! Pase lo que pase, te llevás $ 1.000."
+ },
+ {
+  "key": "e91c28f7",
+  "text": "¡Punto de seguridad! Pase lo que pase, te llevás $ 32.000."
+ },
+ {
+  "key": "35a806a2",
+  "text": "Una decisión inteligente. Te retirás con $ 0."
+ },
+ {
+  "key": "6e423517",
+  "text": "Una decisión inteligente. Te retirás con $ 100."
+ },
+ {
+  "key": "89978040",
+  "text": "Una decisión inteligente. Te retirás con $ 200."
+ },
+ {
+  "key": "2c66b155",
+  "text": "Una decisión inteligente. Te retirás con $ 300."
+ },
+ {
+  "key": "ba1ca233",
+  "text": "Una decisión inteligente. Te retirás con $ 500."
+ },
+ {
+  "key": "6573f791",
+  "text": "Una decisión inteligente. Te retirás con $ 1.000."
+ },
+ {
+  "key": "222ae36a",
+  "text": "Una decisión inteligente. Te retirás con $ 2.000."
+ },
+ {
+  "key": "0c37377c",
+  "text": "Una decisión inteligente. Te retirás con $ 4.000."
+ },
+ {
+  "key": "7b1c3f50",
+  "text": "Una decisión inteligente. Te retirás con $ 8.000."
+ },
+ {
+  "key": "d39bff65",
+  "text": "Una decisión inteligente. Te retirás con $ 16.000."
+ },
+ {
+  "key": "26eb295b",
+  "text": "Una decisión inteligente. Te retirás con $ 32.000."
+ },
+ {
+  "key": "53e2ad3e",
+  "text": "Una decisión inteligente. Te retirás con $ 64.000."
+ },
+ {
+  "key": "360dbb0e",
+  "text": "Una decisión inteligente. Te retirás con $ 125.000."
+ },
+ {
+  "key": "84a11009",
+  "text": "Una decisión inteligente. Te retirás con $ 250.000."
+ },
+ {
+  "key": "32e082fd",
+  "text": "Una decisión inteligente. Te retirás con $ 500.000."
+ },
+ {
+  "key": "4b17d6f4",
+  "text": "¿Quién es el autor del álbum «SOULHEM» (2023)?"
+ },
+ {
+  "key": "b6ed3569",
+  "text": "«SOULHEM» (2023) es un álbum de LoLo, de cloud rap y pop rap."
+ },
+ {
+  "key": "166e0ff8",
+  "text": "¿Quién es el autor de «after fœ» (2026)?"
+ },
+ {
+  "key": "55073819",
+  "text": "«after fœ» (enero de 2026, 7 temas) es de Ceroasterisco (cero*)."
+ },
+ {
+  "key": "1dd89057",
+  "text": "¿Quién es el autor de «La última gota.» (2025)?"
+ },
+ {
+  "key": "a73b1856",
+  "text": "«La última gota.» salió el 8 de octubre de 2025."
+ },
+ {
+  "key": "d3314c46",
+  "text": "¿Quién es el autor del álbum «SLIME SEASON»?"
+ },
+ {
+  "key": "b9608fc1",
+  "text": "«SLIME SEASON» (2026, 8 temas) es el álbum de Slimesanti."
+ },
+ {
+  "key": "54d26a2b",
+  "text": "¿Quién es el autor de «#bigsteppa» (2026)?"
+ },
+ {
+  "key": "36c8f1b5",
+  "text": "«#bigsteppa» (2026) es el último álbum de FRO!, tras «FRO!» y «FRO! 2» (2025)."
+ },
+ {
+  "key": "e72e7ff7",
+  "text": "¿Quién es el autor de «OKUPAS» (2025)?"
+ },
+ {
+  "key": "55c22e56",
+  "text": "«OKUPAS» (2025) es de Little Boogie, rapero de Buenos Aires."
+ },
+ {
+  "key": "3bda413a",
+  "text": "¿Quién editó el mixtape «Murió la música» (2024)?"
+ },
+ {
+  "key": "0a7e8c7f",
+  "text": "«Murió la música» (2024) es de Swaggerboyz, el dúo de Stiffy y AgusFortnite2008."
+ },
+ {
+  "key": "c12f9143",
+  "text": "¿Quién es el autor de «SAYAGLO» (2024)?"
+ },
+ {
+  "key": "92f5df19",
+  "text": "«SAYAGLO» (2024, 13 temas) es de Francis Jeremy, de la serie «Sayago»."
+ },
+ {
+  "key": "d5e8010a",
+  "text": "¿Quién es el autor de «MUY IMBÉCIL»?"
+ },
+ {
+  "key": "7931eff1",
+  "text": "Clúster, rapero de Ensenada, publicó en 2025 el EP «imbécil» y luego el álbum «MUY IMBÉCIL»."
+ },
+ {
+  "key": "472e7377",
+  "text": "¿Quién es el autor de «La Doble Vida Soy un Super Héroe» (2025)?"
+ },
+ {
+  "key": "d0e2a4de",
+  "text": "Salas Flaco publicó ese álbum en 2025."
+ },
+ {
+  "key": "4b76f4b8",
+  "text": "¿Quién es el autor de «De vuelta solo» (2026)?"
+ },
+ {
+  "key": "2788fe24",
+  "text": "«De vuelta solo» (2026) es el último álbum de Enzocerobulto."
+ },
+ {
+  "key": "df0fabdc",
+  "text": "¿Quién es el autor de «autista y bipolar» (2026)?"
+ },
+ {
+  "key": "ecabbf88",
+  "text": "Pabloxo (trap, Buenos Aires) lo publicó en 2026."
+ },
+ {
+  "key": "14a3d878",
+  "text": "¿Quién es el autor de «Las Aventuras del Niño Ansiedad» (2018)?"
+ },
+ {
+  "key": "33d6b32e",
+  "text": "Es el álbum de 2018 de Jugo!, activo desde 2015 en Buenos Aires."
+ },
+ {
+  "key": "f1d0f5e9",
+  "text": "¿Quién es el autor de «Mecánico» (2025)?"
+ },
+ {
+  "key": "be15c5c4",
+  "text": "«Mecánico» (abril de 2025) es de Ceroasterisco (cero*)."
+ },
+ {
+  "key": "25c48f82",
+  "text": "¿Quién canta «Te Vi X Ahí»?"
+ },
+ {
+  "key": "e2eeb994",
+  "text": "«Te Vi X Ahí» y «Por una Noche» están entre los temas más escuchados de Rageylo."
+ },
+ {
+  "key": "753307a0",
+  "text": "¿Quién es el autor de «Blocks»?"
+ },
+ {
+  "key": "46bf6063",
+  "text": "«Blocks» salió por Lost Boys Label; su secuela, «Blocks 2», es de 2024."
+ },
+ {
+  "key": "3b2aa12e",
+  "text": "¿Quién canta «Friendzone:(»?"
+ },
+ {
+  "key": "3d4e3574",
+  "text": "«Friendzone:(» es uno de los sencillos de Slimesanti."
+ },
+ {
+  "key": "2935c9a9",
+  "text": "¿Cuál de estos discos es de LoLo (Rageylo)?"
+ },
+ {
+  "key": "f5f28109",
+  "text": "«JOSEO EXCLUSIVE CLUB.» es de 2025."
+ },
+ {
+  "key": "ed12a9c4",
+  "text": "¿Qué tema reúne a FRO!, Clúster y Ceroasterisco?"
+ },
+ {
+  "key": "d8e19bae",
+  "text": "«plinko» une a FRO!, Clúster y cero*; en «6+0» están Clúster y cero*, pero no FRO!."
+ },
+ {
+  "key": "ec868247",
+  "text": "¿Con qué artista de la lista grabó Slimesanti «LA SiTUACiON.»?"
+ },
+ {
+  "key": "5057364f",
+  "text": "«LA SiTUACiON.» es un sencillo de Slimesanti con LoLo."
+ },
+ {
+  "key": "62596dd0",
+  "text": "¿Cuál de estos temas es de LoLo (Rageylo)?"
+ },
+ {
+  "key": "834b6374",
+  "text": "«JESSE PINKMAN» (2024) y «YO RAPERO, ELLA DELANTERA» (2025) están entre sus temas más populares."
+ },
+ {
+  "key": "656777b1",
+  "text": "¿Cuál de estos temas está en «after fœ» de Ceroasterisco?"
+ },
+ {
+  "key": "769723ce",
+  "text": "«after fœ» incluye «nose si estamos mejor que antes», «tiendo a olvidAr», «estar sin tU.» y «nulos»."
+ },
+ {
+  "key": "f44387aa",
+  "text": "¿Quiénes forman Swaggerboyz?"
+ },
+ {
+  "key": "5592c93f",
+  "text": "Swaggerboyz nació en 2020 del encuentro online de Stiffy y AgusFortnite2008."
+ },
+ {
+  "key": "5ffdc1de",
+  "text": "¿Cómo se llama el álbum de 2022 de Swaggerboyz?"
+ },
+ {
+  "key": "768176a0",
+  "text": "«Plug Park» (2022) precede a «Murió la música» (2024)."
+ },
+ {
+  "key": "c7d76d4a",
+  "text": "¿Cuál es el último disco de Swaggerboyz (2026)?"
+ },
+ {
+  "key": "383a270a",
+  "text": "«Perdiendo Rasgos Adolescentes» (23 de julio de 2026, 14 temas)."
+ },
+ {
+  "key": "e4978160",
+  "text": "¿Cómo se llama la secuela de «Blocks» de Little Boogie?"
+ },
+ {
+  "key": "d76929bc",
+  "text": "«Blocks 2» salió en 2024."
+ },
+ {
+  "key": "8a6bb695",
+  "text": "¿Cuál de estos discos es de FRO!?"
+ },
+ {
+  "key": "d7f84e5a",
+  "text": "«Polifaze» (2023) es un EP de FRO!."
+ },
+ {
+  "key": "ab7108cd",
+  "text": "¿Cuál es el EP de 2026 de Slimesanti?"
+ },
+ {
+  "key": "09cdcba4",
+  "text": "«VIAJE DE IDA» (2026) es el EP de Slimesanti; el álbum es «SLIME SEASON»."
+ },
+ {
+  "key": "ae0145dc",
+  "text": "¿De qué ciudad bonaerense es el rapero Clúster?"
+ },
+ {
+  "key": "c5201483",
+  "text": "Clúster es de Ensenada y tocó en Buenos Aires en Local Support, Emergente y Niceto Club."
+ },
+ {
+  "key": "38ff0127",
+  "text": "¿Cuál fue el primer tema de Clúster, de 2021?"
+ },
+ {
+  "key": "294fbc63",
+  "text": "«Dentro y fuera del agua» nació durante el encierro de 2021."
+ },
+ {
+  "key": "8a2da7fc",
+  "text": "¿Cuál de estos discos es de Salas Flaco?"
+ },
+ {
+  "key": "602c21dc",
+  "text": "«Esdun» (2023) es el primer LP de Salas Flaco."
+ },
+ {
+  "key": "6e859844",
+  "text": "¿Cuál de estos discos es de Enzocerobulto?"
+ },
+ {
+  "key": "4296d091",
+  "text": "«blackalbum» es de 2025."
+ },
+ {
+  "key": "55ea1f04",
+  "text": "¿Cuál de estos discos es de Pabloxo?"
+ },
+ {
+  "key": "1d8581dc",
+  "text": "«la tercera es la vencida» (abril de 2026, 14 temas)."
+ },
+ {
+  "key": "6dc197eb",
+  "text": "¿Cuál de estos discos es de Francis Jeremy?"
+ },
+ {
+  "key": "566d9208",
+  "text": "«SAYAGO EN ARG, Vol. 1» es de 2025."
+ },
+ {
+  "key": "5c643547",
+  "text": "¿Qué artista lanzó el single «Cochino» (2020)?"
+ },
+ {
+  "key": "e17ffdc0",
+  "text": "Jugo! publicó «Babex» (2017), «Cochino» (2020) y «Lu Kang» (2022)."
+ },
+ {
+  "key": "6561a33a",
+  "text": "¿Cuál es el mixtape de 2023 de LoLo (Rageylo)?"
+ },
+ {
+  "key": "61bf16fb",
+  "text": "«BIGMOLI» (2023) salió el mismo año que el álbum «SOULHEM»."
+ },
+ {
+  "key": "79b01f26",
+  "text": "¿En qué tema coinciden Enzocerobulto y Ceroasterisco?"
+ },
+ {
+  "key": "21bc28c2",
+  "text": "«yEye» reúne a Enzocerobulto y cero*, entre otros."
+ },
+ {
+  "key": "6ebce106",
+  "text": "¿Cuántas canciones tiene la edición estándar de «La última gota.» de Enzocerobulto?"
+ },
+ {
+  "key": "2775b622",
+  "text": "La estándar tiene 12 temas (31 min); la Deluxe, de diciembre de 2025, tiene 19."
+ },
+ {
+  "key": "8a6cda23",
+  "text": "¿Cuántas canciones tiene «fœ» de Ceroasterisco (septiembre de 2025)?"
+ },
+ {
+  "key": "7b923754",
+  "text": "«fœ» tiene 7 temas, igual que «after fœ»."
+ },
+ {
+  "key": "422c266e",
+  "text": "¿Cuál es el EP de 2022 de LoLo (Rageylo)?"
+ },
+ {
+  "key": "ae5b9642",
+  "text": "«GEKKO月光» (2022) es el EP más antiguo de LoLo en Album of the Year."
+ },
+ {
+  "key": "3723f083",
+  "text": "¿En qué año nació Little Boogie, rapero de Buenos Aires?"
+ },
+ {
+  "key": "e4f8b335",
+  "text": "Little Boogie nació en 2000."
+ },
+ {
+  "key": "f2e3b97e",
+  "text": "¿Qué single de 2021 posicionó a FRO! entre los primeros nombres del rage argentino?"
+ },
+ {
+  "key": "cfcc4091",
+  "text": "«Drip» (2021) y el EP «Otra Visión» lo lanzaron en el rage local."
+ },
+ {
+  "key": "31f5233d",
+  "text": "¿Cuál es el verdadero nombre de FRO!?"
+ },
+ {
+  "key": "9e9684ad",
+  "text": "FRO! es Facundo Agustín Pelontri, también conocido como Frozouda."
+ },
+ {
+  "key": "8a277994",
+  "text": "¿Cuál es el verdadero nombre de Salas Flaco?"
+ },
+ {
+  "key": "e43a97bd",
+  "text": "Salas Flaco es Máximo Alejandro Salas."
+ },
+ {
+  "key": "ded3c360",
+  "text": "¿Qué otro nombre usa FRO!?"
+ },
+ {
+  "key": "379a6562",
+  "text": "FRO! también aparece como Frozouda."
+ },
+ {
+  "key": "279a4790",
+  "text": "¿Cuál de estos alias usa Ceroasterisco?"
+ },
+ {
+  "key": "0c2b737f",
+  "text": "Ceroasterisco (cero*) también figura como Ciro Romano, Cero223 y Talk."
+ },
+ {
+  "key": "54813581",
+  "text": "¿Cuál de estos alias usa Pabloxo?"
+ },
+ {
+  "key": "6f096be3",
+  "text": "Pabloxo aparece también como Donpabloxo."
+ },
+ {
+  "key": "51a81733",
+  "text": "¿En qué puesto de la lista de Rolling Stone de los mejores álbumes latinos de 2024 quedó «Murió la música»?"
+ },
+ {
+  "key": "14f168da",
+  "text": "Según Wikipedia, «Murió la música» de Swaggerboyz figuró en el puesto 22."
+ },
+ {
+  "key": "770a0b81",
+  "text": "¿Cuántas canciones tiene el EP «GROWN KICK MUSIC, Vol. 1» de Francis Jeremy?"
+ },
+ {
+  "key": "58ea8953",
+  "text": "El EP de 2025 de Francis Jeremy tiene 6 temas."
+ },
+ {
+  "key": "1b1390fd",
+  "text": "¿Cuántas canciones tiene «SLIME SEASON» de Slimesanti?"
+ },
+ {
+  "key": "dd428cbe",
+  "text": "«SLIME SEASON» (26 de noviembre de 2026) tiene 8 temas y dura unos 15 minutos."
+ },
+ {
+  "key": "e824b354",
+  "text": "¿Cuántas canciones tiene «Perdiendo Rasgos Adolescentes» de Swaggerboyz?"
+ },
+ {
+  "key": "49709249",
+  "text": "Según Apple Music tiene 14 temas."
+ },
+ {
+  "key": "bdf3038d",
+  "text": "¿Cuál de estos lugares de Buenos Aires aparece entre los que tocó Clúster?"
+ },
+ {
+  "key": "73795307",
+  "text": "Clúster tocó en Local Support, Emergente y Niceto Club."
+ },
+ {
+  "key": "9770c1c3",
+  "text": "¿Cuál de estos discos de 2024 es de Salas Flaco?"
+ },
+ {
+  "key": "56423e72",
+  "text": "Salas Flaco lo publicó en 2024; «otherwordly» es de Enzocerobulto, «SAYAGLO» de Francis Jeremy y «Blocks 2» de Little Boogie."
+ },
+ {
+  "key": "4b179a25",
+  "text": "¿En qué álbum de LoLo (Rageylo) aparece Slimesanti?"
+ },
+ {
+  "key": "91c9ed80",
+  "text": "Slimesanti figura en «ZARA.» (septiembre de 2026), el último lanzamiento de LoLo."
+ },
+ {
+  "key": "f6a5f155",
+  "text": "¿Cuántas canciones tiene la edición Deluxe de «La última gota.» de Enzocerobulto?"
+ },
+ {
+  "key": "36eb69f7",
+  "text": "La Deluxe (17 de diciembre de 2025) tiene 19 temas y dura 52 minutos."
+ },
+ {
+  "key": "18c951c7",
+  "text": "¿Cuál de estos discos de Ceroasterisco salió primero?"
+ },
+ {
+  "key": "a5b408a3",
+  "text": "Orden: «Mecánico» (abril de 2025), «fœ» (septiembre de 2025), «MecÆ» (noviembre de 2025) y «after fœ» (enero de 2026)."
+ },
+ {
+  "key": "19d3af1d",
+  "text": "¿Qué álbum de 2025 figura en las discografías de Pabloxo, Ceroasterisco y Enzocerobulto?"
+ },
+ {
+  "key": "58065d66",
+  "text": "«MecÆ» aparece en los tres catálogos (Ceroasterisco lo lista en noviembre de 2025)."
+ },
+ {
+  "key": "af955d3b",
+  "text": "¿En qué disco de FRO! colabora Ceroasterisco?"
+ },
+ {
+  "key": "db19eb8b",
+  "text": "Ceroasterisco aparece en «FRO! 2» (2025)."
+ },
+ {
+  "key": "d8cccf7f",
+  "text": "¿Cuál de estos temas es de Salas Flaco?"
+ },
+ {
+  "key": "55c02791",
+  "text": "«El Dinero de Internet» (2025) es de Salas Flaco."
+ },
+ {
+  "key": "a1c06c97",
+  "text": "¿Cuál de estos temas es de Enzocerobulto?"
+ },
+ {
+  "key": "fffbea8a",
+  "text": "«600 pastillas» (2026) es de Enzocerobulto; «Tan Mala» y «Pocaropa» son de Salas Flaco."
+ },
+ {
+  "key": "222d0fad",
+  "text": "¿Qué mixtape de 2026 figura en las apariciones de FRO! y Pabloxo?"
+ },
+ {
+  "key": "4861b2f7",
+  "text": "«Fuckfame: The Mixtape» (2026) aparece en ambos perfiles."
+ },
+ {
+  "key": "36d9ecfd",
+  "text": "¿Cuál es un EP de 2024 de Little Boogie?"
+ },
+ {
+  "key": "aa76f8ec",
+  "text": "«Los Más Odiados» (2024) es un EP de Little Boogie."
+ },
+ {
+  "key": "f9bde877",
+  "text": "¿En qué año salió «Esdun», el primer LP de Salas Flaco?"
+ },
+ {
+  "key": "6ee5d1d0",
+  "text": "«Esdun» es de 2023."
+ },
+ {
+  "key": "aec190fe",
+  "text": "¿Cuál de estos EP de FRO! salió en 2024?"
+ },
+ {
+  "key": "332fa3cb",
+  "text": "«DUDA» (2024); «Otra Visión» es de 2021, «Sintetizame I» de 2022 y «Polifaze» de 2023."
+ },
+ {
+  "key": "e1d2dd18",
+  "text": "¿Qué EP de 2021 de Francis Jeremy aparece en su discografía?"
+ },
+ {
+  "key": "a1d43402",
+  "text": "«El Primer Impacto» (2021) es el EP más antiguo que figura de Francis Jeremy."
+ }
+]

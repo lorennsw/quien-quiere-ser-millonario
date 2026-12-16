@@ -1,33 +1,17 @@
 import * as THREE from 'three';
 import { PRIZES, SAFE, money, tierOf, buildRun, prep, BANK } from './questions.js';
+import { SAY, fmt } from './lines.js';
+import { Voice } from './voice.js';
 
 const $ = (s) => document.querySelector(s);
 const LET = ['A', 'B', 'C', 'D'];
 const pick = (a) => a[(Math.random() * a.length) | 0];
 
-const SAY = {
-  welcome: ['¡Muy buenas noches y bienvenidos a «¿Cuánto sabés del underground argentino?»! Hoy tenemos a un concursante que dice conocer la escena de verdad. ¡Vamos a comprobarlo!'],
-  start: ['Es momento de jugar. Tenés quince preguntas por delante y tres comodines. ¿Listo?'],
-  ask: ['Atención, esta pregunta vale {p}.', 'Vamos con la pregunta número {n}, por {p}.', 'Pregunta {n}. En juego: {p}.'],
-  final: ['Estamos llegando a la pregunta final. Un millón de pesos. Todo el estudio contiene el aliento.'],
-  near: ['Estamos muy cerca. Esta es una pregunta para verdaderos conocedores.'],
-  sure: ['¿Estás seguro de esa respuesta?', '¿Es tu respuesta final?', 'Es momento de tomar una decisión. ¿Estás seguro?'],
-  tense: ['Dijiste {l}: {a}. Veamos...', 'Vamos a ver si tu intuición no falla...', 'Silencio en el estudio... la respuesta es...'],
-  ok: ['¡Respuesta correcta!', '¡Correcto! Qué manera de conocer la escena.', '¡Exacto! El público está de pie.'],
-  bad: ['Lamentablemente, esa no era la respuesta.', 'Uhh... lamentablemente, no. La respuesta correcta era la {l}.'],
-  safe: ['¡Punto de seguridad! Pase lo que pase, te llevás {p}.'],
-  f5050: ['Vamos a eliminar dos respuestas incorrectas. Cincuenta cincuenta.'],
-  fpub: ['Vamos a ver qué opina el público. Estudio, ¡voten!'],
-  fswap: ['Cambiamos la pregunta. Una nueva, de la misma dificultad.'],
-  win: ['¡Un millón de pesos! ¡Sos un verdadero conocedor del underground argentino!'],
-  quit: ['Una decisión inteligente. Te retirás con {p}.'],
-  lose: ['Te vas con {p}. Gracias por jugar.'],
-};
-const fmt = (s, o) => s.replace(/\{(\w)\}/g, (_, k) => o[k] ?? '');
+
 
 export class Game {
   constructor(stage, audio) {
-    this.stage = stage; this.audio = audio; this.run = null; this.idx = 0; this.token = 0; this.phase = 'menu';
+    this.stage = stage; this.audio = audio; this.voice = new Voice(audio); this.run = null; this.idx = 0; this.token = 0; this.phase = 'menu';
     this.lifelines = { f: true, p: true, s: true }; this.sel = -1; this.locked = true; this.elim = new Set();
     this.buildLadder(); this.bind();
     stage.setLookMode(stage.contestant, 'other'); stage.setLookMode(stage.host, 'other');
@@ -70,8 +54,11 @@ export class Game {
   show(sel, on) { $(sel).classList.toggle('on', on); }
   sleep(ms) { const tk = this.token; ms *= (window.__FAST ? 0.04 : 1); return new Promise((res, rej) => setTimeout(() => (tk === this.token ? res() : rej('abort')), ms)); }
   async say(text, ms) {
-    const st = this.stage; st.host.setTalking(true); this.caption(text); this.audio.speak(text);
-    await this.sleep(ms ?? Math.max(1400, text.length * 62)); st.host.setTalking(false);
+    const st = this.stage; st.host.setTalking(true); this.caption(text);
+    const clip = this.voice.play(text); // voz pregrabada si existe; si no, la del navegador
+    const wait = this.sleep(ms ?? Math.max(1400, text.length * 62));
+    if (clip) await Promise.all([clip, this.sleep(600)]); else { this.audio.speak(text); await wait; }
+    st.host.setTalking(false);
   }
   caption(t) { const c = $('#caption'); if (!t) return c.classList.remove('on'); c.textContent = t; c.classList.add('on'); }
 
@@ -81,10 +68,10 @@ export class Game {
     document.body.className = 'is-menu'; this.modal(null); this.show('#end', false); this.caption('');
     st.cinematic = false; st.setShot('menu', 1.2); st.contestant.setState('listen'); st.host.setState('idle'); st.crowd('idle', 1);
     st.setLed('¿CUÁNTO SABÉS DEL', 'UNDERGROUND ARGENTINO?', 'EN VIVO');
-    this.audio.setMode('menu'); this.audio.stopSpeak();
+    this.audio.setMode('menu'); this.audio.stopSpeak(); this.voice.stop();
   }
   start(skipIntro = false) {
-    this.audio.init(); this.token++; this.phase = 'cinematic'; const st = this.stage;
+    this.audio.init(); this.voice.stop(); this.token++; this.phase = 'cinematic'; const st = this.stage;
     this.run = buildRun(); this.idx = 0; this.lifelines = { f: true, p: true, s: true }; this.sel = -1;
     ['llF', 'llP', 'llS'].forEach((id) => $('#' + id).classList.remove('used'));
     this.modal(null); this.show('#end', false);
@@ -95,7 +82,7 @@ export class Game {
     if (skipIntro) { st.cinematic = false; st.setShot('main', 0.01); st.snapShot(); done(); return; }
     st.playIntro(done); this.audio.whoosh();
     // locución de apertura durante el giro
-    const tk = this.token; setTimeout(() => { if (tk === this.token && this.phase === 'cinematic') { st.host.setTalking(true); this.caption(SAY.welcome[0]); this.audio.speak(SAY.welcome[0]); this.audio.applause(4, 0.3); } }, 5200);
+    const tk = this.token; setTimeout(() => { if (tk === this.token && this.phase === 'cinematic') { st.host.setTalking(true); this.caption(SAY.welcome[0]); if (!this.voice.play(SAY.welcome[0])) this.audio.speak(SAY.welcome[0]); this.audio.applause(4, 0.3); } }, 5200);
   }
   skipIntro() { if (this.phase === 'cinematic') { this.stage.cineT = 10.3; } }
 
@@ -153,7 +140,7 @@ export class Game {
     document.querySelectorAll('.opt').forEach((b, k) => b.classList.toggle('sel', k === i));
     st.contestant.setState('select'); st.setLookMode(st.contestant, 'other'); st.host.setState('listen');
     $('#btnConfirm').classList.add('on'); $('#btnConfirm').textContent = `CONFIRMAR ${LET[i]}`;
-    this.caption(pick(SAY.sure)); this.audio.speak($('#caption').textContent); st.host.setTalking(true); setTimeout(() => st.host.setTalking(false), 1600);
+    this.caption(pick(SAY.sure)); if (!this.voice.play($('#caption').textContent)) this.audio.speak($('#caption').textContent); st.host.setTalking(true); setTimeout(() => st.host.setTalking(false), 1600);
   }
   async confirm() {
     if (this.locked || this.sel < 0) return; this.locked = true; this.phase = 'reveal';
@@ -181,7 +168,7 @@ export class Game {
     if (last) { st.burst(280); this.audio.win(); }
     await this.say(last ? SAY.win[0] : pick(SAY.ok), last ? 4200 : 1800);
     if (safe && !last) await this.say(fmt(SAY.safe[0], { p: money(PRIZES[this.idx]) }), 3200);
-    this.caption(this.run.picked[this.idx].fact); await this.sleep(Math.max(3200, this.run.picked[this.idx].fact.length * 42));
+    this.caption(this.run.picked[this.idx].fact); this.voice.play(this.run.picked[this.idx].fact); await this.sleep(Math.max(3200, this.run.picked[this.idx].fact.length * 42));
     if (last) return this.end('win', PRIZES[14]);
     this.idx++; st.contestant.setState('listen'); st.host.setState('idle'); this.audio.setMode(this.idx >= 10 ? 'tension' : 'calm'); await this.ask();
   }
@@ -192,7 +179,7 @@ export class Game {
     await this.sleep(700); el[q.correct].classList.add('right', 'blink2');
     st.contestant.setState('sad'); st.host.setState('sorry'); st.crowd('murmur', 3.5); this.audio.murmur(3); st.setShot('main', 2.2);
     await this.say(fmt(pick(SAY.bad), { l: `${LET[q.correct]}: ${q.options[q.correct]}` }), 3600);
-    this.caption(q.fact); await this.sleep(Math.max(3000, q.fact.length * 42));
+    this.caption(q.fact); this.voice.play(q.fact); await this.sleep(Math.max(3000, q.fact.length * 42));
     const safeWin = this.idx >= 10 ? PRIZES[9] : this.idx >= 5 ? PRIZES[4] : 0;
     this.end('lose', safeWin);
   }
